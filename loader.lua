@@ -7109,10 +7109,10 @@ _o4531["Nonomy/Modules/Utility.lua"] = function(...)
     end
     local _o6981
     if _o6979 then
-      _o6981 = _o6980 .. string.format("getgenv().nonomy_license=%q\nrepeat task.wait() until game:IsLoaded()\ntask.wait()\nif getgenv().NonomyQueuedLoad then return end\ngetgenv().NonomyQueuedLoad = true\nlocal Source repeat local Ok, Result = pcall(game.HttpGet, game, %q) Source = Ok and Result ~= \"\" and Result or nil if not Source then task.wait(5) end until Source\nloadstring(Source)()", 'vibecoded', "https://raw.githubusercontent.com/HUB-Leaks/Nonomy/refs/heads/main/loader.lua")
+      _o6981 = _o6980 .. string.format("getgenv().nonomy_license=%q\nrepeat task.wait() until game:IsLoaded()\ntask.wait()\nif getgenv().NonomyQueuedLoad then return end\ngetgenv().NonomyQueuedLoad = true\nlocal Source repeat local Ok, Result = pcall(game.HttpGet, game, %q) Source = Ok and Result ~= \"\" and Result or nil if not Source then task.wait(5) end until Source\nloadstring(Source)()", _o6979, "https://nonomy.org/fetch/requestscript/")
     elseif NonomyBundle or not isfolder("Nonomy-Core") then
       _o6977:JoinDiscord("z824DsNKAV")
-      _o6981 = _o6980 .. string.format("repeat task.wait() until game:IsLoaded()\ntask.wait()\nif getgenv().NonomyQueuedLoad then return end\ngetgenv().NonomyQueuedLoad = true\nlocal Source repeat local Ok, Result = pcall(game.HttpGet, game, %q) Source = Ok and Result ~= \"\" and Result or nil if not Source then task.wait(5) end until Source\nloadstring(Source)()", "https://raw.githubusercontent.com/HUB-Leaks/Nonomy/refs/heads/main/loader.lua")
+      _o6981 = _o6980 .. string.format("repeat task.wait() until game:IsLoaded()\ntask.wait()\nif getgenv().NonomyQueuedLoad then return end\ngetgenv().NonomyQueuedLoad = true\nlocal Source repeat local Ok, Result = pcall(game.HttpGet, game, %q) Source = Ok and Result ~= \"\" and Result or nil if not Source then task.wait(5) end until Source\nloadstring(Source)()", "https://nonomy.org/fetch/requestscript/")
     else
       local _o6982, _o6983 = pcall(readfile, "Nonomy-Core/Script-Loader.lua")
       if not _o6982 then
@@ -7121,8 +7121,8 @@ _o4531["Nonomy/Modules/Utility.lua"] = function(...)
       end
       _o6981 = _o6980 .. "repeat task.wait() until game:IsLoaded()\ntask.wait()\nif getgenv().NonomyQueuedLoad then return end\ngetgenv().NonomyQueuedLoad = true\n" .. _o6983
     end
-    queue_on_teleport(_o6981)
-    getgenv().QueuedTeleport = true
+    -- queue_on_teleport(_o6981)
+    -- getgenv().QueuedTeleport = true
   end
   function _o6423.ConsumeBusyExecution(_o6984)
     local _o6985 = getgenv().BusyExecution
@@ -8455,7 +8455,7 @@ _o4531["Nonomy/Modules/Require.lua"] = function(...)
   return _o7490
 end
 _o4531["Nonomy/Modules/Version.lua"] = function(...)
-  local _o7540, _o7541 = "https://nonomy.org/api/scripts/version", "NonomySettings/Cache"
+  local _o7540, _o7541 = "VibeCoded", "NonomySettings/Cache"
   local _o7542, _o7543, _o7544, _o7545 = _o7541 .. "/Version.json", 8, {}, nil
   local function _o7546(_o7547)
     if type(_o7547) ~= "string" or _o7547 == "" then
