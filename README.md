@@ -1,6 +1,6 @@
 # Nonomy
 30+ Games Including Jailbreak, Rivals, Blox Fruits, and more! Next time don't vibecode something.
-This is not malware, its pure lua, Nonomy is lying.
+This is not a virus, the entire code is open source for you to view and inspect, completely free.
 
 Run it via 
 ```
